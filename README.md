@@ -2,6 +2,8 @@
 
 [SolidWorks 总装](SolidWorks/OpenArmMini.SLDASM) · [STEP 总装](STEP/OpenArmMini.STEP) · [Apache 2.0 许可证](LICENSE)
 
+![Open Arms Mini 左右主臂装配图](Image/Image.png)
+
 基于 [pkooij/open-arms-mini](https://github.com/pkooij/open-arms-mini) 仓库在 SolidWorks 中重新装配了主臂，STS3215 舵机模型来自 [SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100/blob/main/STEP/SO100/STS3215_03a.step)，舵机控制板安装板进行了修改以便于螺栓固定。
 
 为避免因观察方向不同而混淆左右，零件以左臂为基准，右臂需要单独打印的镜像件统一使用 `Mirror` 前缀。例如，左臂打印 `J2`，右臂打印 `MirrorJ2`。如果某个零件没有对应的 `Mirror` 文件，左右臂就使用同一个模型。
